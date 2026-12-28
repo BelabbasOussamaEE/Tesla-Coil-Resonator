@@ -36,4 +36,22 @@ An upgraded version of the coil was constructed with two 2.5mm wires in parallel
 
 The Primary coil inductance was about 3uH with three turns.
 
+4-Secondary coil : 
+
+The construction of this element was not as straight forward, we had to first build a manually operated winding machine that is able to count the number of the turns using a hall effect sensor and an arduino .
+
+First, a 43cm long PVC pipe , with a diameter of 12.5cm was cut 
+<img width="576" height="1062" alt="sec_2" src="https://github.com/user-attachments/assets/ed174668-1035-4566-9b99-351e6b20a8c2" />
+
+we marked a line parallel to the central axis of the pipe, and drew two circles perpendicular to that axis using papers taped to that line as guides, each 3cm away from one edge of the tube, making the actual copper coil about 40cm long.
+<img width="960" height="1280" alt="sec_1" src="https://github.com/user-attachments/assets/d17a2132-e63b-4859-84bc-dce522da9b06" />
+
+<img width="720" height="1280" alt="sec_3" src="https://github.com/user-attachments/assets/2d0e42e9-7041-4839-aa66-a21f031196b6" />
+
+
+
+
+
+
+
 
