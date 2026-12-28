@@ -17,7 +17,7 @@ This torus is then wrapped in aluminum tape in order to make its surface smoothe
 <img width="1280" height="722" alt="Toroid_2" src="https://github.com/user-attachments/assets/ce57ca97-55b4-42e2-8c91-b9bf866c6d0b" />
 
 2-Ground Plane : 
-This component is necessary to reduce the Resonant frequency 
+This component is necessary to further reduce the Resonant frequency 
 
 A wooden disk of an approximate diameter of 48cm is cut, then covered by aluminum foil and aluminum tape from one side only as can be seen in the full assembly photo <img width="960" height="1280" alt="GP" src="https://github.com/user-attachments/assets/8c5035d1-46ca-4eec-9902-eb3bb3be266e" />
 
