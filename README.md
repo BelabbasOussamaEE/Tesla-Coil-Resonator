@@ -70,8 +70,11 @@ Now, To spin the PVC pipe, we fix a 12V DC motor with a gearbox to a wooden boar
 and we connect the motor shaft to the threaded rod using a stepper motor shaft coupler 
 <img width="2560" height="1444" alt="f" src="https://github.com/user-attachments/assets/9e5efc48-1c5a-4863-82a0-183897fc0cde" />
 
+The Board is fixed orthogonally to the right side wooden slab using screws and a  drill ,making sure to align the motor with the axis of rotation
 
+<img width="1280" height="722" alt="c" src="https://github.com/user-attachments/assets/bdddc9c6-1d9a-44a2-95e4-b681e444edb9" />
 
+A demonstration of the machine's operation is show here : 
 
 
 
