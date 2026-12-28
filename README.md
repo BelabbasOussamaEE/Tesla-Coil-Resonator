@@ -56,7 +56,16 @@ two parallel slabs of wood were fixed to a wooden base, one from either side, th
 Now two square wooden pieces are cut , drilled with holes in the center are used to hold the pipe while allowing us to insert a threaded rod that is coaxial with the pipe .
 <img width="1920" height="2560" alt="mach2" src="https://github.com/user-attachments/assets/5d118e24-c18b-470f-a187-7f74be761c19" />
 
+An aluminum tube is added to hold the enameled copper wire spool and allow it to spin and slide freely to the left or right.
 <img width="2560" height="1920" alt="mach3" src="https://github.com/user-attachments/assets/0925c928-7a16-41d4-9d24-3cc7ac1d38c5" />
+
+A 3D printed wheel is attached to one wooden piece . we used a nut as a heat-set threaded insert and tightened two bolts from both sides to hold everything together, now rotating the threaded rod won't cause the bolts to come loose.
+<img width="1280" height="689" alt="x" src="https://github.com/user-attachments/assets/8e032d6f-9754-46fa-8258-faceeca968e0" />
+
+<img width="930" height="960" alt="t" src="https://github.com/user-attachments/assets/d39202f4-b534-4659-94d1-b031d96f5b27" />
+
+
+
 
 
 
