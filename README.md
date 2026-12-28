@@ -123,7 +123,14 @@ because this is a linear system , (no magnetic saturation) exciting the system w
 
 
 6-Winding machine counting system : 
-Our stated goal in the beginning was to make a winding machine that could count in two directions , such that clockwise rotation increments the counter, and backwards rotation decrements the counter , my idea was to use two reed switches , but those were not available . then the usage of a single hall effect sensor was proposed , by properly processing the analog output of the sensor we can the code if well written could theoretically figure out the direction of rotation : 
+Our stated goal in the beginning was to make a winding machine that could count in two directions , such that clockwise rotation increments the counter, and backwards rotation decrements the counter , my idea was to use two reed switches , but those were not available . then the usage of a single hall effect sensor was proposed , by properly processing the analog output of the sensor we can the code if well written could theoretically figure out the direction of rotation as in this particular implementation :
+
+<img width="1080" height="2400" alt="u" src="https://github.com/user-attachments/assets/27f00f2f-43a8-4143-bbe7-7299d6d4ddf2" />
+
+<img width="1280" height="722" alt="j" src="https://github.com/user-attachments/assets/bb736c2a-3295-4f98-9db7-ca5ae471d0ed" />
+
+The only problem faced was that at high angular speeds the code glitches and it skips some counts , due to the lack of time , we decided to just approximate the number of turns , instead of continuing to debug the code. 
+
 
 
 
