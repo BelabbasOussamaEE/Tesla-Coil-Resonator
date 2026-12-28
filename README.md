@@ -9,8 +9,17 @@ Here are some photos of the final assembly :
 
 
 1-Topload:
+
 The topload was made with an 8cm diameter aluminum flex tube , that was shaped into a toroid around a 15cm diameter plastic former.
 <img width="960" height="1280" alt="Toroid_1" src="https://github.com/user-attachments/assets/ec38176d-937d-42ee-84bb-3b2921a85bc5" />
 
-This torus is then wrapped in aluminum tape in order to make its surface smoother, then its sat atop the secondary coil former (16cm in diameter).
+This torus is then wrapped in aluminum tape in order to make its surface smoother, then it is  sat atop the secondary coil former (16cm in diameter).
 <img width="1280" height="722" alt="Toroid_2" src="https://github.com/user-attachments/assets/ce57ca97-55b4-42e2-8c91-b9bf866c6d0b" />
+
+2-Ground Plane : 
+A wooden disk of an approximate diameter of 48cm is cut, then covered by aluminum foil and aluminum tape from one side only as can be seen in the full assembly photo <img width="960" height="1280" alt="GP" src="https://github.com/user-attachments/assets/8c5035d1-46ca-4eec-9902-eb3bb3be266e" />
+
+
+
+
+
