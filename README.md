@@ -49,6 +49,8 @@ we marked a line parallel to the central axis of the pipe, and drew two circles 
 
 <img width="720" height="1280" alt="sec_3" src="https://github.com/user-attachments/assets/2d0e42e9-7041-4839-aa66-a21f031196b6" />
 
+it is important that the ends were cleanly cut, in order to guarantee that both coils had axes that are perpendicular to the ground plane .
+
 Now we discuss the construction of the winding machine : 
 
 two parallel slabs of wood were fixed to a wooden base, one from either side, then two ball bearings were mounted on top of them, this assembly is supposed to hold the PVC former and allow it to revolve about its axis freely.
@@ -123,7 +125,7 @@ because this is a linear system , (no magnetic saturation) exciting the system w
 
 
 6-Winding machine counting system : 
-Our stated goal in the beginning was to make a winding machine that could count in two directions , such that clockwise rotation increments the counter, and backwards rotation decrements it , my idea was to use two reed switches , but those were not available . then the usage of a single hall effect sensor was proposed , by properly processing the analog output of the sensor we can the code if well written could theoretically figure out the direction of rotation as in this particular implementation :
+Our stated goal in the beginning was to make a winding machine that could count in two directions , such that clockwise rotation increments the counter, and backwards rotation decrements it , my idea was to use two reed switches , but those were not available . then the usage of a single hall effect sensor was proposed (yes we only had one module), by properly processing the analog output of the sensor we can the code if well written could theoretically figure out the direction of rotation as in this particular implementation :
 
 <img width="1080" height="2400" alt="u" src="https://github.com/user-attachments/assets/27f00f2f-43a8-4143-bbe7-7299d6d4ddf2" />
 
@@ -131,7 +133,37 @@ Our stated goal in the beginning was to make a winding machine that could count 
 
 The only problems faced was that at high angular speeds the code glitches and it skips some counts , and that the arduino occasionally freezes after a random amount of time , fearing that we won't obtain a highly reliable solution in time  , we decided to just approximate the number of turns , instead of continuing to debug the code.
 
+The other team members have proposed using two infrared sensors and have designed the code, but for the same reason , we decided not to implement them.
 
+/////////////////////////////////////
+
+Collaborators : Special thanks to every one who contributed to this project .
+@Ghi06les : - measuring and cutting the primary and secondary coils's PVC formers with high accuracy.
+            - hammering the two wooden slabs into the sides of the base
+            - fixing the ball bearings atop the slabs.
+            - attaching the printed wheel to the wooden side piece.
+            - co-designed dual IR sensor counting system (wrote the Arduino code)
+            
+@yourduck : - forming the topload into its indented toroidal shape.
+            - covering the topload with aluminum tape.
+            - traced the circular outline of the ground plane with the intended diameter.
+            - laminated the ground plane with aluminum foil and tape.
+            - made the styrofoam primary-secondary spacer.
+            - co-operated the winding machine by controlling the speed of the motor and freeing the wire when it gets stuck in the spool.
+            
+
+@Anniii888 :- making the twisted pair cable of the primary coil.
+            - making the primary coil.
+            - 
+
+@idir456 : - co-designed dual IR sensor counting system (determined optimal placement of the 
+
+@attia-abdallah : -wrote code for the hall effect sensor module based counting system.
+                  -made the grounding cable (2.5 meter bundle of 4 cables twisted together).
+
+    abdelmakek helped in the torubled shooting of the  hall effect sensor module based counting system. and helped in writing the code
+    massil proposed rotary encoder based solution for turn counting system 
+            
 
 
 
