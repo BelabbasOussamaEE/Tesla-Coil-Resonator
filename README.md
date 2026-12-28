@@ -34,5 +34,6 @@ An upgraded version of the coil was constructed with two 2.5mm wires in parallel
 <img width="828" height="960" alt="Pri_2" src="https://github.com/user-attachments/assets/3fbfcc4b-126c-4ee8-b8bb-284c387117e0" />
 
 
+The Primary coil inductance was about 3uH with three turns.
 
 
