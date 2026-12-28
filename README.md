@@ -123,10 +123,7 @@ because this is a linear system , (no magnetic saturation) exciting the system w
 
 
 6-Winding machine counting system : 
-Although our stated goal in the beginning was to make a winding machine that could count, we have faced many challenges  
-
-
-
+Our stated goal in the beginning was to make a winding machine that could count in two directions , such that clockwise rotation increments the counter, and backwards rotation decrements the counter , my idea was to use two reed switches , but those were not available . then the usage of a single hall effect sensor was proposed , by properly processing the analog output of the sensor we can the code if well written could theoretically figure out the direction of rotation : 
 
 
 
