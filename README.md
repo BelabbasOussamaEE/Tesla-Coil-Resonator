@@ -122,6 +122,10 @@ Explanation of the voltage profile :
 because this is a linear system , (no magnetic saturation) exciting the system with a sinusoidal input guarantees that the voltage and current at every point along the coil is going to be sinusoidal, hence we can represent the voltage at every point as a phasor , if we plot the phasor magnitude of the voltage of each turn along the length of the secondary we get different profiles according to the frequency of excitation.
 
 
+6-Winding machine counting system : 
+Although our stated goal in the beginning was to make a winding machine that could count, we have faced many challenges  
+
+
 
 
 
