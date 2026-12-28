@@ -8,5 +8,9 @@ Here are some photos of the final assembly :
 <img width="1920" height="2560" alt="FinalRes_2" src="https://github.com/user-attachments/assets/f9a9f253-33db-4a1c-b86d-c65e8f96275e" />
 
 
+1-Topload:
+The topload was made with an 8cm diameter aluminum flex tube , that was shaped into a toroid around a 15cm diameter plastic former.
+<img width="960" height="1280" alt="Toroid_1" src="https://github.com/user-attachments/assets/ec38176d-937d-42ee-84bb-3b2921a85bc5" />
 
-
+This torus is then wrapped in aluminum tape in order to make its surface smoother, then its sat atop the secondary coil former (16cm in diameter).
+<img width="1280" height="722" alt="Toroid_2" src="https://github.com/user-attachments/assets/ce57ca97-55b4-42e2-8c91-b9bf866c6d0b" />
