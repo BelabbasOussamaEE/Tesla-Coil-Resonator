@@ -74,7 +74,16 @@ The Board is fixed orthogonally to the right side wooden slab using screws and a
 
 <img width="1280" height="722" alt="c" src="https://github.com/user-attachments/assets/bdddc9c6-1d9a-44a2-95e4-b681e444edb9" />
 
-A demonstration of the machine's operation is show here : 
+A demonstration of the machine's operation is shown here : https://youtu.be/DmCdJi5Fo2E
+
+We also constructed a roller to feed the wire from the spool to the PVC pipe, a fixed one is not ideal because it would require a third operator to move it to the side as the coil winds 
+
+<img width="1280" height="722" alt="s" src="https://github.com/user-attachments/assets/5b9371cc-e501-414a-94bd-4eb8717a4a07" />
+
+
+so we made another handheld one that can be seen in the following winding demo of the actual secondary coil : https://youtube.com/shorts/lrv3J_hzXcg?feature=share
+
+
 
 
 
