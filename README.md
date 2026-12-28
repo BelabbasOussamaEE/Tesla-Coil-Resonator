@@ -163,8 +163,9 @@ Collaborators : Special thanks to every one who contributed to this project .
 
     abdelmakek helped in the torubled shooting of the  hall effect sensor module based counting system. and helped in writing the code
     massil proposed rotary encoder based solution for turn counting system 
-            
 
+      yacine laminated the surface of the secondary coil with transparent sheets   and made the connections for secondary and helped assemble the final system
+      
 
 
 
