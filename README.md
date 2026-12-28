@@ -24,6 +24,8 @@ A wooden disk of an approximate diameter of 48cm is cut, then covered by aluminu
 After twisting four wires together , we connect one side to the groundplane, and the other side to a hot water radiator's exposed pipe.
 then the bottom of the secondary connects to the groundplane too.
 
+The purpose of that grounding cable was to ensure that the groundplane's voltage is forced to stay at or near 0V.in once instance, the cable got disconnected from the pipe, causing a small corona discharge to form between the primary coil's terminales and the groundplane (there were in direct contact).
+
 
 
 
