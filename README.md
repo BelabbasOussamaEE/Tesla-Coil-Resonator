@@ -81,9 +81,18 @@ We also constructed a roller to feed the wire from the spool to the PVC pipe, a 
 <img width="1280" height="722" alt="s" src="https://github.com/user-attachments/assets/5b9371cc-e501-414a-94bd-4eb8717a4a07" />
 
 
-so we made another handheld one that can be seen in the following winding demo of the actual secondary coil : https://youtube.com/shorts/lrv3J_hzXcg?feature=share
+so we made another handheld one that can be seen in the following winding demo of the actual secondary coil : https://youtube.com/shorts/lrv3J_hzXcg?feature=share.
 
+As you can see in the video, this machine requires to people to be operated, one to feed the wire to the PVC pipe and make sure no gaps or overlaps happen between the turns , and a second one to control the speed of the motor and free the wire when it gets stuck in the spool, the winding process took about 45mins.
 
+the completed coil is shown in the following figure :
+<img width="1444" height="2560" alt="o" src="https://github.com/user-attachments/assets/06e6847a-b91c-4f31-8b35-4b8cd34df3bc" />
+The total number of turns was approximated to be 1416 turns by counting that of a 2cm segment measured by a caliper because of the validity of the constant pitch assumption : 
+<img width="1280" height="960" alt="a" src="https://github.com/user-attachments/assets/520969bf-be10-4e98-a7c5-c80936ad3098" />
+the nominal copper core diameter is 0.25mm and the length of the coil is 39.98cm.
+
+Using a Styrofoam spacer , the secondary coil is inserted coaxially into the primary coil former as shown here 
+<img width="1280" height="1280" alt="b" src="https://github.com/user-attachments/assets/0fc3f258-cb71-4f6a-b6cc-de5631ea9480" />
 
 
 
