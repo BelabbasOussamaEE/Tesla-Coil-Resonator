@@ -94,8 +94,17 @@ the nominal copper core diameter is 0.25mm and the length of the coil is 39.98cm
 Using a Styrofoam spacer , the secondary coil is inserted coaxially into the primary coil former as shown here 
 <img width="1280" height="1280" alt="b" src="https://github.com/user-attachments/assets/0fc3f258-cb71-4f6a-b6cc-de5631ea9480" />
 
+To protect the Secondary winding from mechanical damage , or racing sparks, we cover the coil with four clear A4 cover sheets that are made with rigid PVC , it can withstand high voltages . we recommend the use of capton tape instead if available .
 
 
+5-Measurement of the resonant frequency : 
+by driving the primary coil with a function generator through a 100ohm resistor , we can excite this distributed system with a variable frequency and observe the response on the oscilloscope .
+channel 1 is connected to a probe that is suspended in the air close to the topload , and channel two measures the output voltage of the function generator , a frequency meter is also connected across the output of the generator to validate the readings on its screen. as shown in the following setup : 
+<img width="1444" height="2560" alt="c" src="https://github.com/user-attachments/assets/8da0335c-e2bc-4029-972a-dc054a7e931d" />
+
+<img width="2560" height="1444" alt="p" src="https://github.com/user-attachments/assets/f6e162b6-dea8-4e95-b6e1-1bff4872003c" />
+
+This Helical transmission lines supports infinitely many resonant modes 
 
 
 
