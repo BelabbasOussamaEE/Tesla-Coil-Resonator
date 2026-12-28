@@ -64,6 +64,15 @@ A 3D printed wheel is attached to one wooden piece . we used a nut as a heat-set
 
 <img width="930" height="960" alt="t" src="https://github.com/user-attachments/assets/d39202f4-b534-4659-94d1-b031d96f5b27" />
 
+Now, To spin the PVC pipe, we fix a 12V DC motor with a gearbox to a wooden board using 1mm copper wires fed through holes in the board
+<img width="2560" height="1444" alt="h" src="https://github.com/user-attachments/assets/95842038-8c30-48ef-af15-604590654b39" />
+
+and we connect the motor shaft to the threaded rod using a stepper motor shaft coupler 
+<img width="2560" height="1444" alt="f" src="https://github.com/user-attachments/assets/9e5efc48-1c5a-4863-82a0-183897fc0cde" />
+
+
+
+
 
 
 
