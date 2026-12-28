@@ -16,6 +16,7 @@ This torus is then wrapped in aluminum tape in order to make its surface smoothe
 <img width="1280" height="722" alt="Toroid_2" src="https://github.com/user-attachments/assets/ce57ca97-55b4-42e2-8c91-b9bf866c6d0b" />
 
 2-Ground Plane : 
+
 This component is necessary to further reduce the Resonant frequency 
 
 A wooden disk of an approximate diameter of 48cm is cut, then covered by aluminum foil and aluminum tape from one side only as can be seen in the full assembly photo <img width="960" height="1280" alt="GP" src="https://github.com/user-attachments/assets/8c5035d1-46ca-4eec-9902-eb3bb3be266e" />
@@ -26,6 +27,7 @@ then the bottom of the secondary connects to the groundplane too.
 The purpose of that grounding cable was to ensure that the groundplane's voltage is forced to stay at or near 0V. In once instance, the cable got disconnected from the pipe during operation, causing a small corona discharge to form between the primary coil's terminales and the groundplane (there were in direct contact).
 
 3-Primary Coil:
+
 A 16cm diameter PVC pipe, was cut 21.5cm long, and was used to wind the primary coil with 2.5mm isolated copper wire, however , this turned out to be a poor choice because the isolation melted during operation , the causing its twisted terminal's innter copper cores to contact, which subsequently led to the explosion of the driver mosfets.
 <img width="1280" height="722" alt="Pri" src="https://github.com/user-attachments/assets/65fa9085-16a3-444b-88f2-031c99df5107" />
 
@@ -97,13 +99,29 @@ To protect the Secondary winding from mechanical damage , or racing sparks, we c
 
 
 5-Measurement of the resonant frequency : 
+
 by driving the primary coil with a function generator through a 100ohm resistor , we can excite this distributed system with a variable frequency and observe the response on the oscilloscope .
 channel 1 is connected to a probe that is suspended in the air close to the topload , and channel two measures the output voltage of the function generator , a frequency meter is also connected across the output of the generator to validate the readings on its screen. as shown in the following setup : 
 <img width="1444" height="2560" alt="c" src="https://github.com/user-attachments/assets/8da0335c-e2bc-4029-972a-dc054a7e931d" />
 
 <img width="2560" height="1444" alt="p" src="https://github.com/user-attachments/assets/f6e162b6-dea8-4e95-b6e1-1bff4872003c" />
 
-This Helical transmission lines supports infinitely many resonant modes 
+This Helical transmission line supports infinitely many resonant modes , the first of which being the fundamental quarter-wave resonance ,in which the voltage profile looks like sin(x) over the domain [0,pi/2]. the voltage is 0V at the bottom of the coil, and maximum at the top.
+
+The first resonance is measured to be about 153.4Khz, during which the response is 180deg out of phase with the input voltage of the generator.
+
+<img width="1280" height="720" alt="n" src="https://github.com/user-attachments/assets/434fab57-0614-44af-b49c-7dc82da2b1a0" />
+
+That is because the current of the primary is almost in phase with its voltage, due to the 100ohm resistor dominating the 2*pi*153.4khz*3uh = 2.3ohms of the primary, which implies the induced current in the secondary is 90deg out of phase with the source voltage, and because the coil is operating at its first resonance , the voltage at the top is 90deg with the current at the bottom, hence arg(Vtop)-arg(Vsource) = 90+90 = 180deg. 
+
+A second resonance is found at about 405.39khz, at which the voltage profile is sin(x) over the domain [0,pi] (the halfwave resonance) as observed in the following video : https://youtu.be/d0Woq6SOBrg
+
+It can be seen that the voltage amplitude first increases from [0 to L/2], then decreases from [L/2 to 0] such that L is the length of the coil. 
+
+Explanation of the voltage profile : 
+because this is a linear system , (no magnetic saturation) exciting the system with a sinusoidal input guarantees that the voltage and current at every point along the coil is going to be sinusoidal, hence we can represent the voltage at every point as a phasor , if we plot the phasor magnitude of the voltage of each turn along the length of the secondary we get different profiles according to the frequency of excitation.
+
+
 
 
 
