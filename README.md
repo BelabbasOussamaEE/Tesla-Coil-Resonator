@@ -24,8 +24,14 @@ A wooden disk of an approximate diameter of 48cm is cut, then covered by aluminu
 After twisting four wires together , we connect one side to the groundplane, and the other side to a hot water radiator's exposed pipe.
 then the bottom of the secondary connects to the groundplane too.
 
-The purpose of that grounding cable was to ensure that the groundplane's voltage is forced to stay at or near 0V.in once instance, the cable got disconnected from the pipe, causing a small corona discharge to form between the primary coil's terminales and the groundplane (there were in direct contact).
+The purpose of that grounding cable was to ensure that the groundplane's voltage is forced to stay at or near 0V. In once instance, the cable got disconnected from the pipe during operation, causing a small corona discharge to form between the primary coil's terminales and the groundplane (there were in direct contact).
 
+3-Primary Coil:
+A 16cm diameter PVC pipe, was cut 21.5cm long, and was used to wind the primary coil with 2.5mm isolated copper wire, however , this turned out to be a poor choice because the isolation melted during operation , the causing its twisted terminal's innter copper cores to contact, which subsequently led to the explosion of the driver mosfets.
+<img width="1280" height="722" alt="Pri" src="https://github.com/user-attachments/assets/65fa9085-16a3-444b-88f2-031c99df5107" />
+
+An upgraded version of the coil was constructed with two 2.5mm wires in parallel instead of one : 
+<img width="828" height="960" alt="Pri_2" src="https://github.com/user-attachments/assets/3fbfcc4b-126c-4ee8-b8bb-284c387117e0" />
 
 
 
