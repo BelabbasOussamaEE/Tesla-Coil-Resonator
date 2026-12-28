@@ -48,6 +48,18 @@ we marked a line parallel to the central axis of the pipe, and drew two circles 
 
 <img width="720" height="1280" alt="sec_3" src="https://github.com/user-attachments/assets/2d0e42e9-7041-4839-aa66-a21f031196b6" />
 
+Now we discuss the construction of the winding machine : 
+
+two parallel slabs of wood were fixed to a wooden base, one from either side, then two ball bearings were mounted on top of them, this assembly is supposed to hold the PVC former and allow it to revolve about its axis freely.
+<img width="960" height="1280" alt="mach4" src="https://github.com/user-attachments/assets/86ac6082-997e-4778-833f-a0694fe858e6" />
+
+Now two square wooden pieces are cut , drilled with holes in the center are used to hold the pipe while allowing us to insert a threaded rod that is coaxial with the pipe .
+<img width="1920" height="2560" alt="mach2" src="https://github.com/user-attachments/assets/5d118e24-c18b-470f-a187-7f74be761c19" />
+
+<img width="2560" height="1920" alt="mach3" src="https://github.com/user-attachments/assets/0925c928-7a16-41d4-9d24-3cc7ac1d38c5" />
+
+
+
 
 
 
