@@ -194,7 +194,7 @@ Collaborators: Special thanks to everyone who contributed to this project.
 @attia-abdallah:
 
 - Wrote code for the Hall effect sensor module based counting system.
-- Made the groundin cable (2.5 meter bundle of 4 cables twisted together) alongside Chemsou.
+- Made the grounding cable (2.5 meter bundle of 4 cables twisted together) alongside Chemsou.
 
 Abdelmalek helped in the troubleshooting of the Hall effect sensor module based counting system, and helped in writing the code.
 
