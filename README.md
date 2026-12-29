@@ -118,6 +118,8 @@ Using a Styrofoam spacer, the secondary coil is inserted coaxially into the prim
 <img width="1280" height="1280" alt="b" src="https://github.com/user-attachments/assets/0fc3f258-cb71-4f6a-b6cc-de5631ea9480" />
 
 To protect the secondary winding from mechanical damage, or racing sparks, we cover the coil with four clear A4 cover sheets that are made with rigid PVC; it can withstand high voltages. We recommend the use of Kapton tape instead if available.
+<img width="1280" height="722" alt="h" src="https://github.com/user-attachments/assets/20140533-4526-4c45-8cbc-3cd7d11f2a00" />
+
 
 
 5- Measurement of the resonant frequency:
