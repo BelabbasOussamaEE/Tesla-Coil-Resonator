@@ -202,4 +202,6 @@ Abdelmalek helped in the troubleshooting of the Hall effect sensor module based 
 
 Massil proposed rotary encoder based solution for turn counting system.
 
-Yacine laminated the surface of the secondary coil with transparent sheets, made the connections for the secondary and helped assemble the final system.
+@yacine-abd11:
+ -Laminated the surface of the secondary coil with transparent sheets.
+ -made the connections for the secondary and helped assemble the final system.
