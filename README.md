@@ -136,7 +136,7 @@ The first resonance is measured to be about 153.4kHz, during which the response 
 
 <img width="1280" height="720" alt="n" src="https://github.com/user-attachments/assets/434fab57-0614-44af-b49c-7dc82da2b1a0" />
 
-That is because the current of the primary is almost in phase with its voltage, due to the 100ohm resistor dominating the 2\*pi\*153.4kHz\*3uH = 2.3ohms of the primary, which implies the induced current in the secondary is 90deg out of phase with the source voltage, and because the coil is operating at its first resonance, the voltage at the top is 90deg with the current at the bottom, hence arg(Vtop)-arg(Vsource) = 90+90 = 180deg.
+That is because the current of the primary is almost in phase with its voltage, due to the 100ohm resistor dominating the 2\*pi\*153.4kHz\*3uH = 2.3ohms of the primary, which implies the induced current in the secondary is 90deg out of phase with the source voltage, and because the coil is operating at its first resonance, the voltage at the top is 90deg out of phase with the current at the bottom, hence arg(Vtop)-arg(Vsource) = 90+90 = 180deg.
 
 A second resonance is found at about 405.39kHz. This is the three-quarter-wave resonance, in which the ideal voltage profile looks like |sin(x)| over the domain [0,3pi/2], as shown in the following video: https://youtu.be/d0Woq6SOBrg
 
