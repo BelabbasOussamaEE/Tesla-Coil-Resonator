@@ -179,6 +179,7 @@ Collaborators: Special thanks to everyone who contributed to this project.
 - Laminated the ground plane with aluminum foil and tape.
 - Made the Styrofoam primary-secondary spacer.
 - Co-operated the winding machine by controlling the speed of the motor and freeing the wire when it gets stuck in the spool.
+- Attached the motor assembly to the right hand side wooden slab.
 
 @Anniii888:
 
@@ -194,7 +195,7 @@ Collaborators: Special thanks to everyone who contributed to this project.
 - Wrote code for the Hall effect sensor module based counting system.
 - Made the grounding cable (2.5 meter bundle of 4 cables twisted together) alongside Chemsou.
 
-Abdelmakek helped in the troubleshooting of the Hall effect sensor module based counting system, and helped in writing the code.
+Abdelmalek helped in the troubleshooting of the Hall effect sensor module based counting system, and helped in writing the code.
 
 Massil proposed rotary encoder based solution for turn counting system.
 
