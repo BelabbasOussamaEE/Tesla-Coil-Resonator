@@ -181,6 +181,7 @@ Collaborators: Special thanks to everyone who contributed to this project.
 - Co-operated the winding machine by controlling the speed of the motor and freeing the wire when it gets stuck in the spool.
 - Attached the motor assembly to the right hand side wooden slab.
 - Carved the circular trenches that hold the secondary former during rotation.
+
 @Anniii888:
 
 - Making the twisted pair cable of the primary coil.
