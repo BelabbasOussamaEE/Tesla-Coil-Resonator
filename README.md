@@ -183,6 +183,7 @@ Collaborators: Special thanks to everyone who contributed to this project.
 - Co-operated the winding machine by controlling the speed of the motor and freeing the wire when it gets stuck in the spool.
 - Attached the motor assembly to the right hand side wooden slab.
 - Carved the circular trenches that hold the secondary former during rotation.
+- Glued the wire spool rail to the winding machine .
 
 @Anniii888:
 
@@ -192,16 +193,20 @@ Collaborators: Special thanks to everyone who contributed to this project.
 @idir456:
 
 - Co-designed dual IR sensor counting system (determined optimal placement of the IR sensors and helped develop the logic for the code).
+- Helped in the measurement of the resonant frequency.
 
 @attia-abdallah:
 
 - Wrote code for the Hall effect sensor module based counting system.
 - Made the grounding cable (2.5 meter bundle of 4 cables twisted together) alongside Chemsou.
 
-Abdelmalek helped in the troubleshooting of the Hall effect sensor module based counting system, and helped in writing the code.
-
-Massil proposed rotary encoder based solution for turn counting system.
-
 @yacine-abd11:
  -Laminated the surface of the secondary coil with transparent sheets.
  -made the connections for the secondary and helped assemble the final system.
+
+ 
+Abdelmalek helped in the troubleshooting of the Hall effect sensor module based counting system, and helped in writing the code.
+
+Massil proposed rotary encoder based solution for turn counting system and helped cut the wooden disk alongside with salah (still dont have thier usernames)
+
+
